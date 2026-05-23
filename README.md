@@ -1,0 +1,2 @@
+# Chineyai
+Deriv bot 
